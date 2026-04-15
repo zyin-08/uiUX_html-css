@@ -33,7 +33,7 @@
         <span>Accede a tu panel seguro</span>
       </header>
 
-      <form action="login.php" method="post" class="auth-form" novalidate>
+      <form action="../../Controller/userController.php" method="post" class="auth-form" novalidate>
         <div class="form-group">
           <label for="user">Correo electrónico</label>
           <input
